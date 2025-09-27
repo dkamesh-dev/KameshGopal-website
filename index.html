@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HQI Templates</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background: #f2f4f8; padding: 0; }
+
+    /* Solid Dark Blue Opendoor watermark */
+body::before {
+  content: "OPENDOOR";
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 140px;   /* Big size */
+  font-weight: bold;
+  color: #00008B;     /* Solid Dark Blue */
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+  opacity: 0.25;      /* Adjust visibility (you can increase or decrease) */
+}
+    /* Navigation bar */
+    .navbar {
+      background: #007BFF;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: background 0.2s;
+    }
+
+    .navbar a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px 20px;
+      z-index: 1;
+      position: relative;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #0d1a26;
+    }
+
+    .template {
+      background: linear-gradient(145deg, #ffffff, #e6f0ff);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 25px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .template:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+    }
+
+    h2 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1.3rem;
+      margin-bottom: 15px;
+      color: #007BFF;
+    }
+
+    .copy-btn {
+      background: #007BFF;
+      color: white;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .copy-btn:hover {
+      background: #0056b3;
+    }
+
+    .content {
+      background: #f7f9fc;
+      padding: 15px;
+      border-radius: 8px;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      font-size: 0.95rem;
+      color: #333;
+    }
+
+    @media(max-width: 600px){
+      h2 { font-size: 1.1rem; }
+      .copy-btn { padding: 5px 10px; font-size: 0.85rem; }
+      .navbar { gap: 6px; }
+      .navbar a { font-size: 0.85rem; padding: 4px 8px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation bar with all headings -->
+  <div class="navbar">
+    <a href="#hpmvisit">🏠 HPM Visit</a>
+    <a href="#hpmnotes">🗒️ HPM Notes</a>
+    <a href="#lwo">🛠️ LWO</a>
+    <a href="#vendor">🧹 Vendor</a>
+    <a href="#followup">🔄 Follow-up</a>
+    <a href="#photo">📸 Photo</a>
+    <a href="#noaction">🚫 No Action</a>
+    <a href="#side">💬 Side Notes</a>
+    <a href="#vendornotes">📝 Vendor Notes</a>
+    <a href="#incident">🚨 Incident</a>
+  </div>
+
+  <div class="container">
+    <h1>HQI & Maintenance Templates</h1>
+
+    <!-- 🔽 all your templates remain unchanged exactly as you pasted 🔽 -->
+
+    <div class="template" id="hpmvisit">
+      <h2>🏠 HPM Visit Template
+        <button class="copy-btn" onclick="copyContent(this)">Copy</button>
+      </h2>
+      <div class="content">
+Flip state:  
+HPM name:  
+Visit created Date:  
+Last visit completed on:  
+last visit Link:  
+Last visit completed by:  
+Notes:
+      </div>
+    </div>
+
+    <div class="template" id="hpmnotes">
+      <h2>🗒️ HPM VISIT NOTES
+       <button class="copy-btn" onclick="copyContent(this)">Copy</button>
+      </h2>
+      <div class="content">
+Flip State:  
+DOM:  
+No Of Time issue reported:  
+Issue:
+      </div>
+    </div>
+
+    <div class="template" id="lwo">
+      <h2>🛠️/🧰 LWO Template
+        <button class="copy-btn" onclick="copyContent(this)">Copy</button>
+      </h2>
+      <div class="content">
+Flip state:  
+Last WO completed related to this issue:   
+Photos related to the feedback:  
+No Of Time issue reported:  
+Notes - Action & Reason for Action:
+      </div>
+    </div>
+
+    <div class="template" id="vendor">
+      <h2>🧹/🌴/🏊‍♂️ Maintenance Vendor Template
+      <button class="copy-btn" onclick="copyContent(this)">Copy</button>
+      </h2>
+      <div class="content">
+Flip State:  
+Last Landscaping visit date and if photos related to feedback:  
+Last Cleaning visit date and if photos related to feedback:  
+Last Pool visit date and if photos related to feedback:  
+No of Times Issue reported:  
+Notes - Action & Reason for Action:  
+Maintenance Vendor notes:
+      </div>
+    </div>
+
+    <div class="template" id="followup">
+      <h2>🔄⏳ Follow-up / Closing Template
+       <button class="copy-btn" onclick="copyContent(this)">Copy</button>
+      </h2>
+      <div class="content">
+Flip State:  
+Issue Reported On: [Insert Date]  
+Current Status: [Pending / In Progress / Awaiting Vendor / Completed]:  
+Follow-Up Action Required:
+      </div>
+    </div>
+
+    <div class="template" id="photo">
+      <h2>📸🖼️ Photo Auditing
+       <button class="copy-btn" onclick="copyContent(this)">Copy</button>
+      </h2>
+      <div class="content">
+Flip state:  
+Notes - Action & Reason for Action:
+      </div>
+    </div>
+
+    <div class="template" id="noaction">
+      <h2>🚫 No Action Closing Template
+       <button class="copy-btn" onclick="copyContent(this)">Copy</button>
+      </h2>
+      <div class="content">
+Flip state:  
+Notes - Action & Reason for Action:
+      </div>
+    </div>
+
+    <div class="template" id="side">
+      <h2>💬 Side Conversation Notes
+       <button class="copy-btn" onclick="copyContent(this)">Copy</button>
+      </h2>
+      <div class="content">
+Flip State:  
+DOM:  
+Last Landscaping /Cleaning/ Pool /visit date and if photos related to feedback:  
+No of Times Issue reported:  
+Last HPM visit completed on:  
+Notes - Action & Reason for Action:
+      </div>
+    </div>
+
+    <div class="template" id="vendornotes">
+      <h2>📝 Maintenance Vendor notes
+       <button class="copy-btn" onclick="copyContent(this)">Copy</button>
+      </h2>
+      <div class="content">
+Hello Team, We received feedback from the customer regarding [ISSUE]. Upon checking, you already have a scheduled visit for this property on [DATE]. Kindly review this issue during your visit, and let us know if you need any assistance. Please ensure to upload the relevant photos once the issue is addressed.
+      </div>
+    </div>
+
+    <div class="template" id="incident">
+      <h2>🚨 Incident Report Template
+      <button class="copy-btn" onclick="copyContent(this)">Copy</button>
+      </h2>
+      <div class="content">
+Flip State:  
+DOM:  
+No of Times Issue reported:  
+Incident report Link:  
+Notes - Action & Reason for Action:
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function copyContent(button) {
+      const contentDiv = button.closest('.template').querySelector('.content');
+      const text = contentDiv.innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        button.innerText = 'Copied ✅';
+        setTimeout(() => { button.innerText = 'Copy'; }, 1500);
+      }).catch(() => {
+        alert('Failed to copy text');
+      });
+    }
+  </script>
+</body>
+</html>
+Cs
